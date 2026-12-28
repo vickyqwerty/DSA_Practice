@@ -1,0 +1,23 @@
+package PATTERNS;
+import java.util.*;
+public class pattern15 {
+    static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for (int i = n; i>=1 ; i--) {
+            char character = 'A';
+            for(int  j= i; j>=1 ; j--){
+                System.out.print(character);
+                character +=1;
+            }
+            System.out.println();
+        }
+    }
+}
+output:
+5
+ABCDE
+ABCD
+ABC
+AB
+A
