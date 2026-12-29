@@ -1,7 +1,9 @@
 package BASIC_MATHS;
 import java.util.*;
 public class COUNT_NO_OF_ODD_DIGITS {
-    public  int solution(long num){
+    public  int solution(long n){
+     //Uses the absolute value because only the digits matter here.
+        long num = Math.abs((long)n);
         if(num == 0){
             return 0;
         }
