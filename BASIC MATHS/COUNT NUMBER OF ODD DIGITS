@@ -3,6 +3,8 @@ import java.util.*;
 public class COUNT_NO_OF_ODD_DIGITS {
     public  int solution(long n){
      //Uses the absolute value because only the digits matter here.
+     //Math.abs is used to return the absolute value ie the positive value of a given number
+        
         long num = Math.abs((long)n);
         if(num == 0){
             return 0;
