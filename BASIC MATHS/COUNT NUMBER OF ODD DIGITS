@@ -1,0 +1,29 @@
+package BASIC_MATHS;
+import java.util.*;
+public class COUNT_NO_OF_ODD_DIGITS {
+    public  int solution(long num){
+        if(num == 0){
+            return 0;
+        }
+        int count =0;
+        while(num >0){
+            if(num % 10 ==1 || num%10 == 3 || num % 10 ==5 || num % 10 ==7 || num %9 == 9 ){
+                count++;
+            }
+            num = num/10;
+        }
+        return  count;
+    }
+
+
+    static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        long number =sc.nextLong();
+        COUNT_NO_OF_ODD_DIGITS obj = new COUNT_NO_OF_ODD_DIGITS();
+        System.out.println(obj.solution(number));
+    }
+}
+OUTPUT:
+
+102030405
+3
