@@ -1,1 +1,27 @@
+package BASIC_MATHS;
+import java.util.*;
+public class REVERSE_A_NUMBER {
+    static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        long n = sc.nextInt();
+        // boolean isNegative stores that the number is negative.
+        boolean isNegative = n <0;
+        long number  = Math.abs((long) n);
+        long reverse =0;
+        while(number >0){
+            reverse  = (reverse *10)/* shifts unit place after each iteration */ + (number%10)/* adds the last digit*/ ;
+            number /=10;
+        }
+        if(isNegative){
+            System.out.println(-reverse);
+        }else{
+            System.out.println(reverse);
+        }
+    }
+}
+output:
+82354
+45382
 
+-1200
+-21
